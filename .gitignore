@@ -1,0 +1,61 @@
+# Ignore unnecessary system files
+.DS_Store
+Thumbs.db
+
+# Ignore OS-specific files
+Desktop.ini
+
+# Ignore IDE-specific files
+.vscode/
+
+# Ignore Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+Logs/
+UserSettings/
+
+# Ignore auto-generated meta files
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.csproj
+*.unityproj
+*.sln
+*.tmproj
+
+# Ignore other unnecessary files
+*.swp
+*.bak
+*.svd
+*.pidb.meta
+
+# Ignore crash and debug logs
+sysinfo.txt
+
+# Ignore builds
+*.apk
+*.aab
+*.xcodeproj
+
+# Ignore files created by Unity Collaborate
+.collab/
+
+# Ignore auto-generated lighting data
+/Assets/**/LightingData.asset
+/Assets/**/ReflectionProbe-*.exr
+
+# Ignore Asset Store downloaded assets
+/Assets/AssetStoreTools*
+
+# Include essential directories but exclude unnecessary files
+!Assets/
+Assets/Settings/Scenes/*.unity
+Assets/Sprites/*.png
+Assets/Tile Palette/*.asset
+
+# Include custom templates and scenes
+!Assets/Settings/Lit2DSceneTemplate.scenetemplate
